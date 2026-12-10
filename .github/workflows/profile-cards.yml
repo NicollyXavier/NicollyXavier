@@ -19,7 +19,7 @@ jobs:
       - name: Generate profile cards
         uses: seijikohara/profile-cards-action@v1
         with:
-          github-token: ${{ secrets.GITHUB_TOKEN }}
+          github-token: ${{ secrets.GH_TOKEN }}
           username: NicollyXavier
           cards: overview,languages
           output-dir: assets
